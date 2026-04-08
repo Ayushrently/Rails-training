@@ -1,1 +1,1 @@
-# Rails-training
+# Ruby and Rails training
